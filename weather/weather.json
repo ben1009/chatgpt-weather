@@ -1,13 +1,13 @@
 {
-  "request_id": "chatgpt-bj-wangjing-20261127-weekend",
-  "query": "北京朝阳区望京八十中2026年11月28日、29日逐小时周末天气、温度、体感、风和降水",
+  "request_id": "chatgpt-bj-wangjing-20261130-1024",
+  "query": "北京八十中望京校区2026年11月30日今天逐小时气温体感降水及未来三天",
   "location": "北京市第八十中学望京校区",
   "coordinates": {
     "longitude": 116.47574,
     "latitude": 40.00989
   },
-  "requested_at": "2026-11-27T21:32:00+08:00",
-  "fetched_at": "2026-11-27T13:30:57Z",
+  "requested_at": "2026-11-30T10:24:02+08:00",
+  "fetched_at": "2026-11-30T02:24:24Z",
   "source": "Caiyun Weather API",
   "status": "ok",
   "sections": {
@@ -31,23 +31,23 @@
   "timezone": "Asia/Shanghai",
   "unit": "metric",
   "coverage": {
-    "daily_start": "2026-11-27T00:00+08:00",
-    "daily_end": "2026-11-29T00:00+08:00",
+    "daily_start": "2026-11-30T00:00+08:00",
+    "daily_end": "2026-12-02T00:00+08:00",
     "daily_entries": 3,
-    "hourly_start": "2026-11-27T21:00+08:00",
-    "hourly_end": "2026-11-29T20:00+08:00",
+    "hourly_start": "2026-11-30T10:00+08:00",
+    "hourly_end": "2026-12-02T09:00+08:00",
     "hourly_entries": 48,
     "precipitation": {
       "daily": {
-        "start": "2026-11-27T00:00+08:00",
-        "end": "2026-11-29T00:00+08:00",
+        "start": "2026-11-30T00:00+08:00",
+        "end": "2026-12-02T00:00+08:00",
         "entries": 3,
         "missing_times": [],
         "cadence_valid": true
       },
       "hourly": {
-        "start": "2026-11-27T21:00+08:00",
-        "end": "2026-11-29T20:00+08:00",
+        "start": "2026-11-30T10:00+08:00",
+        "end": "2026-12-02T09:00+08:00",
         "entries": 48,
         "missing_times": [],
         "cadence_valid": true
@@ -57,9 +57,9 @@
   "summary": "未来24小时晴",
   "hourly_summary": "未来24小时晴",
   "current": {
-    "temperature": 6.16,
-    "apparent_temperature": 3.5,
-    "humidity": 0.23,
+    "temperature": 5.66,
+    "apparent_temperature": 3.3,
+    "humidity": 0.59,
     "precipitation": {
       "local": {
         "status": "ok",
@@ -72,16 +72,16 @@
         "intensity": 0.0
       }
     },
-    "skycon": "CLEAR_NIGHT",
+    "skycon": "CLEAR_DAY",
     "wind": {
-      "speed": 3.72,
-      "direction": 315.78
+      "speed": 5.51,
+      "direction": 332.76
     }
   },
   "alerts": null,
   "daily": [
     {
-      "date": "2026-11-27T00:00+08:00",
+      "date": "2026-11-30T00:00+08:00",
       "precipitation": {
         "max": 0.0,
         "min": 0.0,
@@ -101,65 +101,26 @@
         "probability": 0
       },
       "temperature": {
-        "max": 10.44,
-        "min": 3.58,
-        "avg": 4.86
+        "max": 13.0,
+        "min": -1.08,
+        "avg": 9.55
       },
       "temperature_08h_20h": {
-        "max": 10.44,
-        "min": 4.51,
-        "avg": 8.45
+        "max": 13.0,
+        "min": 1.0,
+        "avg": 8.93
       },
       "temperature_20h_32h": {
-        "max": 7.29,
-        "min": 0.49,
-        "avg": 3.22
-      },
-      "skycon": "CLEAR_NIGHT",
-      "skycon_08h_20h": "CLEAR_DAY",
-      "skycon_20h_32h": "CLEAR_NIGHT"
-    },
-    {
-      "date": "2026-11-28T00:00+08:00",
-      "precipitation": {
-        "max": 0.0,
-        "min": 0.0,
-        "avg": 0.0,
-        "probability": 0
-      },
-      "precipitation_08h_20h": {
-        "max": 0.0,
-        "min": 0.0,
-        "avg": 0.0,
-        "probability": 0
-      },
-      "precipitation_20h_32h": {
-        "max": 0.0,
-        "min": 0.0,
-        "avg": 0.0,
-        "probability": 0
-      },
-      "temperature": {
-        "max": 9.9,
-        "min": 0.48,
-        "avg": 4.45
-      },
-      "temperature_08h_20h": {
-        "max": 9.9,
-        "min": 0.48,
-        "avg": 6.56
-      },
-      "temperature_20h_32h": {
-        "max": 5.46,
-        "min": -0.37,
-        "avg": 1.55
+        "max": 8.04,
+        "min": 1.36,
+        "avg": 3.94
       },
       "skycon": "CLEAR_DAY",
       "skycon_08h_20h": "CLEAR_DAY",
-      "skycon_20h_32h": "PARTLY_CLOUDY_NIGHT"
+      "skycon_20h_32h": "CLEAR_NIGHT"
     },
     {
-      "date": "2026-11-29T00:00+08:00",
+      "date": "2026-12-01T00:00+08:00",
       "precipitation": {
         "max": 0.0,
         "min": 0.0,
@@ -179,505 +140,544 @@
         "probability": 0
       },
       "temperature": {
-        "max": 8.1,
-        "min": -0.49,
-        "avg": 2.76
+        "max": 9.52,
+        "min": 0.85,
+        "avg": 4.53
       },
       "temperature_08h_20h": {
-        "max": 8.1,
-        "min": -0.49,
-        "avg": 4.82
+        "max": 9.52,
+        "min": 0.85,
+        "avg": 6.32
       },
       "temperature_20h_32h": {
-        "max": 3.15,
-        "min": -0.8,
-        "avg": 0.3
+        "max": 5.09,
+        "min": -0.73,
+        "avg": 1.35
       },
       "skycon": "PARTLY_CLOUDY_DAY",
-      "skycon_08h_20h": "CLEAR_DAY",
-      "skycon_20h_32h": "CLEAR_NIGHT"
+      "skycon_08h_20h": "PARTLY_CLOUDY_DAY",
+      "skycon_20h_32h": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "date": "2026-12-02T00:00+08:00",
+      "precipitation": {
+        "max": 0.0,
+        "min": 0.0,
+        "avg": 0.0,
+        "probability": 0
+      },
+      "precipitation_08h_20h": {
+        "max": 0.0,
+        "min": 0.0,
+        "avg": 0.0,
+        "probability": 0
+      },
+      "precipitation_20h_32h": {
+        "max": 0.0,
+        "min": 0.0,
+        "avg": 0.0,
+        "probability": 0
+      },
+      "temperature": {
+        "max": 9.16,
+        "min": -0.73,
+        "avg": 3.77
+      },
+      "temperature_08h_20h": {
+        "max": 9.16,
+        "min": -0.72,
+        "avg": 5.78
+      },
+      "temperature_20h_32h": {
+        "max": 5.3,
+        "min": 1.32,
+        "avg": 3.52
+      },
+      "skycon": "PARTLY_CLOUDY_DAY",
+      "skycon_08h_20h": "PARTLY_CLOUDY_DAY",
+      "skycon_20h_32h": "PARTLY_CLOUDY_NIGHT"
     }
   ],
   "hourly": [
     {
-      "datetime": "2026-11-27T21:00+08:00",
+      "datetime": "2026-11-30T10:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 6.16,
-      "apparent_temperature": 3.5,
+      "temperature": 5.66,
+      "apparent_temperature": 3.3,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T11:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 9.35,
+      "apparent_temperature": 6.7,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T12:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 12.93,
+      "apparent_temperature": 9.7,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T13:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 13.0,
+      "apparent_temperature": 8.4,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T14:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 13.0,
+      "apparent_temperature": 7.9,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T15:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 13.0,
+      "apparent_temperature": 8.3,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T16:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 13.0,
+      "apparent_temperature": 9.0,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-11-30T17:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 12.46,
+      "apparent_temperature": 9.0,
       "skycon": "CLEAR_NIGHT"
     },
     {
-      "datetime": "2026-11-27T22:00+08:00",
+      "datetime": "2026-11-30T18:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 4.83,
+      "temperature": 10.2,
+      "apparent_temperature": 6.8,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-11-30T19:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 8.04,
+      "apparent_temperature": 5.1,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-11-30T20:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 7.05,
+      "apparent_temperature": 4.0,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-11-30T21:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 6.4,
+      "apparent_temperature": 3.1,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-11-30T22:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 5.36,
       "apparent_temperature": 2.2,
       "skycon": "CLEAR_NIGHT"
     },
     {
-      "datetime": "2026-11-27T23:00+08:00",
+      "datetime": "2026-11-30T23:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.58,
-      "apparent_temperature": 0.4,
+      "temperature": 4.24,
+      "apparent_temperature": 1.0,
       "skycon": "CLEAR_NIGHT"
     },
     {
-      "datetime": "2026-11-28T00:00+08:00",
+      "datetime": "2026-12-01T00:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.65,
-      "apparent_temperature": -0.8,
+      "temperature": 3.46,
+      "apparent_temperature": 0.1,
       "skycon": "CLEAR_NIGHT"
     },
     {
-      "datetime": "2026-11-28T01:00+08:00",
+      "datetime": "2026-12-01T01:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.16,
+      "temperature": 2.62,
+      "apparent_temperature": -1.3,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T02:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 2.38,
+      "apparent_temperature": -1.7,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T03:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 2.53,
       "apparent_temperature": -1.1,
-      "skycon": "CLEAR_NIGHT"
+      "skycon": "PARTLY_CLOUDY_NIGHT"
     },
     {
-      "datetime": "2026-11-28T02:00+08:00",
+      "datetime": "2026-12-01T04:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.76,
+      "temperature": 2.1,
+      "apparent_temperature": -1.2,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T05:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.73,
       "apparent_temperature": -1.4,
-      "skycon": "CLEAR_NIGHT"
+      "skycon": "PARTLY_CLOUDY_NIGHT"
     },
     {
-      "datetime": "2026-11-28T03:00+08:00",
+      "datetime": "2026-12-01T06:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.61,
-      "apparent_temperature": -2.3,
-      "skycon": "CLEAR_NIGHT"
+      "temperature": 1.36,
+      "apparent_temperature": -1.6,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
     },
     {
-      "datetime": "2026-11-28T04:00+08:00",
+      "datetime": "2026-12-01T07:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 0.83,
-      "apparent_temperature": -2.4,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-28T05:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 0.49,
-      "apparent_temperature": -2.5,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-28T06:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 0.5,
-      "apparent_temperature": -2.4,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-28T07:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 0.48,
-      "apparent_temperature": -2.3,
+      "temperature": 0.85,
+      "apparent_temperature": -2.0,
       "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T08:00+08:00",
+      "datetime": "2026-12-01T08:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.37,
-      "apparent_temperature": -1.5,
+      "temperature": 1.46,
+      "apparent_temperature": -1.4,
       "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T09:00+08:00",
+      "datetime": "2026-12-01T09:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.84,
-      "apparent_temperature": 0.2,
+      "temperature": 3.63,
+      "apparent_temperature": 0.7,
       "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T10:00+08:00",
+      "datetime": "2026-12-01T10:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 5.56,
-      "apparent_temperature": 1.6,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T11:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 6.8,
-      "apparent_temperature": 2.1,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T12:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 7.93,
-      "apparent_temperature": 2.9,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T13:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 8.76,
-      "apparent_temperature": 3.7,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T14:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 9.51,
-      "apparent_temperature": 4.8,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T15:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 9.9,
-      "apparent_temperature": 5.4,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T16:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 9.59,
-      "apparent_temperature": 5.5,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-28T17:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 8.08,
-      "apparent_temperature": 4.7,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-28T18:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 6.92,
-      "apparent_temperature": 3.9,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-28T19:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.46,
+      "temperature": 5.44,
       "apparent_temperature": 2.7,
-      "skycon": "CLEAR_NIGHT"
+      "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T20:00+08:00",
+      "datetime": "2026-12-01T11:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 4.49,
-      "apparent_temperature": 1.9,
-      "skycon": "CLEAR_NIGHT"
+      "temperature": 6.38,
+      "apparent_temperature": 3.4,
+      "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T21:00+08:00",
+      "datetime": "2026-12-01T12:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.75,
-      "apparent_temperature": 1.3,
-      "skycon": "CLEAR_NIGHT"
+      "temperature": 7.37,
+      "apparent_temperature": 4.1,
+      "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-28T22:00+08:00",
+      "datetime": "2026-12-01T13:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.69,
-      "apparent_temperature": 0.3,
-      "skycon": "CLEAR_NIGHT"
+      "temperature": 8.4,
+      "apparent_temperature": 4.8,
+      "skycon": "PARTLY_CLOUDY_DAY"
     },
     {
-      "datetime": "2026-11-28T23:00+08:00",
+      "datetime": "2026-12-01T14:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.6,
-      "apparent_temperature": -0.9,
-      "skycon": "CLEAR_NIGHT"
+      "temperature": 9.17,
+      "apparent_temperature": 5.6,
+      "skycon": "PARTLY_CLOUDY_DAY"
     },
     {
-      "datetime": "2026-11-29T00:00+08:00",
+      "datetime": "2026-12-01T15:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 0.84,
-      "apparent_temperature": -1.8,
+      "temperature": 9.52,
+      "apparent_temperature": 5.8,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-12-01T16:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 9.26,
+      "apparent_temperature": 5.9,
+      "skycon": "PARTLY_CLOUDY_DAY"
+    },
+    {
+      "datetime": "2026-12-01T17:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 7.87,
+      "apparent_temperature": 4.8,
       "skycon": "PARTLY_CLOUDY_NIGHT"
     },
     {
-      "datetime": "2026-11-29T01:00+08:00",
+      "datetime": "2026-12-01T18:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 0.22,
-      "apparent_temperature": -2.5,
+      "temperature": 6.5,
+      "apparent_temperature": 3.6,
       "skycon": "PARTLY_CLOUDY_NIGHT"
     },
     {
-      "datetime": "2026-11-29T02:00+08:00",
+      "datetime": "2026-12-01T19:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 5.09,
+      "apparent_temperature": 2.3,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T20:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 4.04,
+      "apparent_temperature": 1.4,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T21:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 3.3,
+      "apparent_temperature": 0.7,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T22:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 2.56,
+      "apparent_temperature": -0.1,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-01T23:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.69,
+      "apparent_temperature": -1.0,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T00:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.13,
+      "apparent_temperature": -1.6,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T01:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 0.43,
+      "apparent_temperature": -2.3,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T02:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 0.07,
+      "apparent_temperature": -2.6,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T03:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.19,
+      "apparent_temperature": -2.8,
+      "skycon": "PARTLY_CLOUDY_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T04:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.47,
+      "apparent_temperature": -3.1,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T05:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.67,
+      "apparent_temperature": -3.3,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T06:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.73,
+      "apparent_temperature": -3.3,
+      "skycon": "CLEAR_NIGHT"
+    },
+    {
+      "datetime": "2026-12-02T07:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.72,
+      "apparent_temperature": -3.4,
+      "skycon": "CLEAR_DAY"
+    },
+    {
+      "datetime": "2026-12-02T08:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
       "temperature": 0.04,
       "apparent_temperature": -2.7,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T03:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": -0.0,
-      "apparent_temperature": -2.7,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T04:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": -0.01,
-      "apparent_temperature": -2.6,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-11-29T05:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": -0.14,
-      "apparent_temperature": -2.8,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T06:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": -0.37,
-      "apparent_temperature": -3.1,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T07:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": -0.49,
-      "apparent_temperature": -3.2,
-      "skycon": "PARTLY_CLOUDY_DAY"
-    },
-    {
-      "datetime": "2026-11-29T08:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 0.35,
-      "apparent_temperature": -2.4,
-      "skycon": "PARTLY_CLOUDY_DAY"
-    },
-    {
-      "datetime": "2026-11-29T09:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.1,
-      "apparent_temperature": -0.7,
       "skycon": "CLEAR_DAY"
     },
     {
-      "datetime": "2026-11-29T10:00+08:00",
+      "datetime": "2026-12-02T09:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.71,
-      "apparent_temperature": 1.1,
+      "temperature": 2.63,
+      "apparent_temperature": 0.0,
       "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T11:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 4.88,
-      "apparent_temperature": 2.4,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T12:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.88,
-      "apparent_temperature": 3.4,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T13:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 6.99,
-      "apparent_temperature": 4.5,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T14:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 7.7,
-      "apparent_temperature": 5.2,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T15:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 8.1,
-      "apparent_temperature": 5.7,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T16:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 7.73,
-      "apparent_temperature": 5.4,
-      "skycon": "CLEAR_DAY"
-    },
-    {
-      "datetime": "2026-11-29T17:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 6.29,
-      "apparent_temperature": 3.9,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T18:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 4.57,
-      "apparent_temperature": 2.1,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T19:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 3.15,
-      "apparent_temperature": 0.6,
-      "skycon": "CLEAR_NIGHT"
-    },
-    {
-      "datetime": "2026-11-29T20:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.19,
-      "apparent_temperature": -0.3,
-      "skycon": "CLEAR_NIGHT"
     }
   ]
 }
