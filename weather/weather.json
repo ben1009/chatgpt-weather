@@ -1,13 +1,13 @@
 {
-  "request_id": "chatgpt-bj-wangjing-20261204-2126",
-  "query": "北京八十中望京校区12月5日至6日周末逐日逐小时天气，降水、气温、体感、风",
+  "request_id": "chatgpt-bj-wangjing-20261205-1927",
+  "query": "北京八十中望京校区12月6日逐日逐小时天气，降水、气温、体感、风",
   "location": "北京市第八十中学望京校区",
   "coordinates": {
     "longitude": 116.47574,
     "latitude": 40.00989
   },
-  "requested_at": "2026-12-04T21:26:00+08:00",
-  "fetched_at": "2026-12-04T13:27:03Z",
+  "requested_at": "2026-12-05T19:27:00+08:00",
+  "fetched_at": "2026-12-05T11:28:05Z",
   "source": "Caiyun Weather API",
   "status": "ok",
   "sections": {
@@ -31,35 +31,35 @@
   "timezone": "Asia/Shanghai",
   "unit": "metric",
   "coverage": {
-    "daily_start": "2026-12-04T00:00+08:00",
-    "daily_end": "2026-12-06T00:00+08:00",
+    "daily_start": "2026-12-05T00:00+08:00",
+    "daily_end": "2026-12-07T00:00+08:00",
     "daily_entries": 3,
-    "hourly_start": "2026-12-04T21:00+08:00",
-    "hourly_end": "2026-12-06T20:00+08:00",
+    "hourly_start": "2026-12-05T19:00+08:00",
+    "hourly_end": "2026-12-07T18:00+08:00",
     "hourly_entries": 48,
     "precipitation": {
       "daily": {
-        "start": "2026-12-04T00:00+08:00",
-        "end": "2026-12-06T00:00+08:00",
+        "start": "2026-12-05T00:00+08:00",
+        "end": "2026-12-07T00:00+08:00",
         "entries": 3,
         "missing_times": [],
         "cadence_valid": true
       },
       "hourly": {
-        "start": "2026-12-04T21:00+08:00",
-        "end": "2026-12-06T20:00+08:00",
+        "start": "2026-12-05T19:00+08:00",
+        "end": "2026-12-07T18:00+08:00",
         "entries": 48,
         "missing_times": [],
         "cadence_valid": true
       }
     }
   },
-  "summary": "阴，明天凌晨2点钟后转小雪，其后多云",
-  "hourly_summary": "阴，明天凌晨2点钟后转小雪，其后多云",
+  "summary": "阴，明天傍晚19点钟后转小雪",
+  "hourly_summary": "阴，明天傍晚19点钟后转小雪",
   "current": {
-    "temperature": 2.66,
-    "apparent_temperature": 0.7,
-    "humidity": 0.71,
+    "temperature": 4.76,
+    "apparent_temperature": 2.8,
+    "humidity": 0.65,
     "precipitation": {
       "local": {
         "status": "ok",
@@ -72,65 +72,26 @@
         "intensity": 0.0
       }
     },
-    "skycon": "PARTLY_CLOUDY_NIGHT",
+    "skycon": "CLOUDY",
     "wind": {
-      "speed": 2.3,
-      "direction": 320.08
+      "speed": 2.92,
+      "direction": 22.46
     }
   },
   "alerts": null,
   "daily": [
     {
-      "date": "2026-12-04T00:00+08:00",
-      "precipitation": {
-        "max": 0.0,
-        "min": 0.0,
-        "avg": 0.0,
-        "probability": 0
-      },
-      "precipitation_08h_20h": {
-        "max": 0.0,
-        "min": 0.0,
-        "avg": 0.0,
-        "probability": 0
-      },
-      "precipitation_20h_32h": {
-        "max": 0.1275,
-        "min": 0.0,
-        "avg": 0.0309,
-        "probability": 60
-      },
-      "temperature": {
-        "max": 9.11,
-        "min": -1.65,
-        "avg": 2.3
-      },
-      "temperature_08h_20h": {
-        "max": 9.11,
-        "min": -1.65,
-        "avg": 5.25
-      },
-      "temperature_20h_32h": {
-        "max": 4.44,
-        "min": 2.0,
-        "avg": 2.65
-      },
-      "skycon": "LIGHT_HAZE",
-      "skycon_08h_20h": "CLEAR_DAY",
-      "skycon_20h_32h": "LIGHT_SNOW"
-    },
-    {
       "date": "2026-12-05T00:00+08:00",
       "precipitation": {
-        "max": 0.1275,
+        "max": 0.0416,
         "min": 0.0,
-        "avg": 0.0155,
+        "avg": 0.0,
         "probability": 0
       },
       "precipitation_08h_20h": {
-        "max": 0.0,
+        "max": 0.0416,
         "min": 0.0,
-        "avg": 0.0,
+        "avg": 0.0035,
         "probability": 0
       },
       "precipitation_20h_32h": {
@@ -140,294 +101,113 @@
         "probability": 0
       },
       "temperature": {
-        "max": 5.6,
-        "min": 1.53,
-        "avg": 3.2
+        "max": 6.0,
+        "min": 0.81,
+        "avg": 3.64
       },
       "temperature_08h_20h": {
-        "max": 5.6,
-        "min": 2.12,
-        "avg": 3.94
+        "max": 6.0,
+        "min": 1.78,
+        "avg": 4.73
       },
       "temperature_20h_32h": {
-        "max": 3.78,
-        "min": 1.22,
-        "avg": 1.86
+        "max": 4.76,
+        "min": 2.58,
+        "avg": 3.14
       },
       "skycon": "CLOUDY",
       "skycon_08h_20h": "CLOUDY",
-      "skycon_20h_32h": "LIGHT_HAZE"
+      "skycon_20h_32h": "CLOUDY"
     },
     {
       "date": "2026-12-06T00:00+08:00",
       "precipitation": {
-        "max": 1.6153,
+        "max": 2.075,
         "min": 0.0,
-        "avg": 0.1613,
+        "avg": 0.3239,
         "probability": 60
       },
       "precipitation_08h_20h": {
+        "max": 0.0592,
+        "min": 0.0,
+        "avg": 0.0049,
+        "probability": 0
+      },
+      "precipitation_20h_32h": {
+        "max": 2.075,
+        "min": 0.2333,
+        "avg": 0.8819,
+        "probability": 70
+      },
+      "temperature": {
+        "max": 3.93,
+        "min": 0.33,
+        "avg": 2.5
+      },
+      "temperature_08h_20h": {
+        "max": 3.93,
+        "min": 2.31,
+        "avg": 2.92
+      },
+      "temperature_20h_32h": {
+        "max": 2.35,
+        "min": -1.49,
+        "avg": -0.08
+      },
+      "skycon": "LIGHT_SNOW",
+      "skycon_08h_20h": "CLOUDY",
+      "skycon_20h_32h": "MODERATE_SNOW"
+    },
+    {
+      "date": "2026-12-07T00:00+08:00",
+      "precipitation": {
+        "max": 0.8128,
+        "min": 0.0,
+        "avg": 0.1226,
+        "probability": 60
+      },
+      "precipitation_08h_20h": {
+        "max": 0.0753,
+        "min": 0.0,
+        "avg": 0.0063,
+        "probability": 0
+      },
+      "precipitation_20h_32h": {
         "max": 0.0,
         "min": 0.0,
         "avg": 0.0,
         "probability": 0
       },
-      "precipitation_20h_32h": {
-        "max": 1.6153,
-        "min": 0.0,
-        "avg": 0.5319,
-        "probability": 70
-      },
       "temperature": {
-        "max": 3.06,
-        "min": -0.28,
-        "avg": 1.57
+        "max": 3.45,
+        "min": -1.99,
+        "avg": 0.34
       },
       "temperature_08h_20h": {
-        "max": 3.06,
-        "min": 1.15,
-        "avg": 2.17
+        "max": 3.45,
+        "min": -1.99,
+        "avg": 1.28
       },
       "temperature_20h_32h": {
-        "max": 1.56,
-        "min": -2.67,
-        "avg": -0.66
+        "max": 0.58,
+        "min": -2.55,
+        "avg": -1.18
       },
       "skycon": "LIGHT_SNOW",
       "skycon_08h_20h": "CLOUDY",
-      "skycon_20h_32h": "MODERATE_SNOW"
+      "skycon_20h_32h": "CLOUDY"
     }
   ],
   "hourly": [
-    {
-      "datetime": "2026-12-04T21:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.66,
-      "apparent_temperature": 0.7,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-12-04T22:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.25,
-      "apparent_temperature": -0.2,
-      "skycon": "LIGHT_HAZE"
-    },
-    {
-      "datetime": "2026-12-04T23:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.0,
-      "apparent_temperature": -0.7,
-      "skycon": "LIGHT_HAZE"
-    },
-    {
-      "datetime": "2026-12-05T00:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.0,
-      "apparent_temperature": -0.8,
-      "skycon": "LIGHT_HAZE"
-    },
-    {
-      "datetime": "2026-12-05T01:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.0,
-      "apparent_temperature": -0.9,
-      "skycon": "LIGHT_HAZE"
-    },
-    {
-      "datetime": "2026-12-05T02:00+08:00",
-      "precipitation": {
-        "value": 0.0802,
-        "probability": 60
-      },
-      "temperature": 2.11,
-      "apparent_temperature": -0.7,
-      "skycon": "LIGHT_SNOW"
-    },
-    {
-      "datetime": "2026-12-05T03:00+08:00",
-      "precipitation": {
-        "value": 0.1275,
-        "probability": 60
-      },
-      "temperature": 2.54,
-      "apparent_temperature": -0.0,
-      "skycon": "LIGHT_SNOW"
-    },
-    {
-      "datetime": "2026-12-05T04:00+08:00",
-      "precipitation": {
-        "value": 0.0588,
-        "probability": 0
-      },
-      "temperature": 2.92,
-      "apparent_temperature": 0.2,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T05:00+08:00",
-      "precipitation": {
-        "value": 0.0507,
-        "probability": 0
-      },
-      "temperature": 2.72,
-      "apparent_temperature": 0.0,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T06:00+08:00",
-      "precipitation": {
-        "value": 0.0539,
-        "probability": 0
-      },
-      "temperature": 2.7,
-      "apparent_temperature": 0.3,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T07:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.32,
-      "apparent_temperature": 0.1,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T08:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.19,
-      "apparent_temperature": 0.0,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T09:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.12,
-      "apparent_temperature": -0.3,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T10:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 2.51,
-      "apparent_temperature": 0.1,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T11:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 3.1,
-      "apparent_temperature": 0.7,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T12:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 3.94,
-      "apparent_temperature": 1.3,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T13:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 4.69,
-      "apparent_temperature": 2.2,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T14:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.13,
-      "apparent_temperature": 2.9,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T15:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.54,
-      "apparent_temperature": 3.4,
-      "skycon": "CLOUDY"
-    },
-    {
-      "datetime": "2026-12-05T16:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.6,
-      "apparent_temperature": 3.5,
-      "skycon": "PARTLY_CLOUDY_DAY"
-    },
-    {
-      "datetime": "2026-12-05T17:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 5.3,
-      "apparent_temperature": 3.4,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
-    {
-      "datetime": "2026-12-05T18:00+08:00",
-      "precipitation": {
-        "value": 0.0,
-        "probability": 0
-      },
-      "temperature": 4.83,
-      "apparent_temperature": 2.9,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
-    },
     {
       "datetime": "2026-12-05T19:00+08:00",
       "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.78,
-      "apparent_temperature": 1.9,
-      "skycon": "PARTLY_CLOUDY_NIGHT"
+      "temperature": 4.76,
+      "apparent_temperature": 2.8,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-05T20:00+08:00",
@@ -435,9 +215,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.93,
-      "apparent_temperature": 1.0,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.94,
+      "apparent_temperature": 1.8,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-05T21:00+08:00",
@@ -445,9 +225,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.4,
-      "apparent_temperature": 0.4,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.36,
+      "apparent_temperature": 1.3,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-05T22:00+08:00",
@@ -455,9 +235,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.91,
-      "apparent_temperature": -0.1,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.12,
+      "apparent_temperature": 1.1,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-05T23:00+08:00",
@@ -465,9 +245,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.53,
-      "apparent_temperature": -0.4,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.0,
+      "apparent_temperature": 1.0,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T00:00+08:00",
@@ -475,9 +255,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.53,
-      "apparent_temperature": -0.4,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.0,
+      "apparent_temperature": 1.0,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T01:00+08:00",
@@ -485,9 +265,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.48,
-      "apparent_temperature": -0.6,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 3.0,
+      "apparent_temperature": 0.9,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T02:00+08:00",
@@ -495,9 +275,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.41,
-      "apparent_temperature": -0.8,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 2.92,
+      "apparent_temperature": 0.7,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T03:00+08:00",
@@ -505,9 +285,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.39,
-      "apparent_temperature": -0.9,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 2.62,
+      "apparent_temperature": 0.3,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T04:00+08:00",
@@ -515,9 +295,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.38,
-      "apparent_temperature": -0.9,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 2.74,
+      "apparent_temperature": 0.3,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T05:00+08:00",
@@ -525,9 +305,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.22,
-      "apparent_temperature": -1.0,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 2.58,
+      "apparent_temperature": -0.0,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T06:00+08:00",
@@ -535,9 +315,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.32,
-      "apparent_temperature": -1.1,
-      "skycon": "LIGHT_HAZE"
+      "temperature": 2.64,
+      "apparent_temperature": -0.0,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T07:00+08:00",
@@ -545,8 +325,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.3,
-      "apparent_temperature": -1.0,
+      "temperature": 2.54,
+      "apparent_temperature": -0.1,
       "skycon": "CLOUDY"
     },
     {
@@ -555,8 +335,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.15,
-      "apparent_temperature": -1.1,
+      "temperature": 2.65,
+      "apparent_temperature": -0.0,
       "skycon": "CLOUDY"
     },
     {
@@ -565,9 +345,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.64,
-      "apparent_temperature": -0.6,
-      "skycon": "FOG"
+      "temperature": 2.78,
+      "apparent_temperature": 0.1,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T10:00+08:00",
@@ -575,9 +355,9 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.76,
-      "apparent_temperature": -0.4,
-      "skycon": "FOG"
+      "temperature": 2.64,
+      "apparent_temperature": -0.1,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T11:00+08:00",
@@ -585,8 +365,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 1.84,
-      "apparent_temperature": -0.6,
+      "temperature": 2.38,
+      "apparent_temperature": -0.3,
       "skycon": "CLOUDY"
     },
     {
@@ -595,8 +375,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.15,
-      "apparent_temperature": -0.3,
+      "temperature": 2.31,
+      "apparent_temperature": -0.4,
       "skycon": "CLOUDY"
     },
     {
@@ -605,8 +385,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.62,
-      "apparent_temperature": 0.2,
+      "temperature": 2.55,
+      "apparent_temperature": -0.1,
       "skycon": "CLOUDY"
     },
     {
@@ -615,8 +395,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.85,
-      "apparent_temperature": 0.6,
+      "temperature": 3.37,
+      "apparent_temperature": 1.1,
       "skycon": "CLOUDY"
     },
     {
@@ -625,8 +405,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 3.06,
-      "apparent_temperature": 0.9,
+      "temperature": 3.93,
+      "apparent_temperature": 1.5,
       "skycon": "CLOUDY"
     },
     {
@@ -635,8 +415,8 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.94,
-      "apparent_temperature": 0.7,
+      "temperature": 3.81,
+      "apparent_temperature": 1.4,
       "skycon": "CLOUDY"
     },
     {
@@ -645,39 +425,259 @@
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 2.58,
-      "apparent_temperature": 0.3,
+      "temperature": 3.21,
+      "apparent_temperature": 0.9,
       "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T18:00+08:00",
       "precipitation": {
-        "value": 0.0,
+        "value": 0.0592,
         "probability": 0
       },
-      "temperature": 2.16,
-      "apparent_temperature": -0.1,
-      "skycon": "FOG"
+      "temperature": 2.87,
+      "apparent_temperature": 0.4,
+      "skycon": "CLOUDY"
     },
     {
       "datetime": "2026-12-06T19:00+08:00",
       "precipitation": {
-        "value": 0.0,
-        "probability": 0
+        "value": 0.8581,
+        "probability": 60
       },
-      "temperature": 1.56,
-      "apparent_temperature": -0.6,
-      "skycon": "FOG"
+      "temperature": 2.35,
+      "apparent_temperature": 0.0,
+      "skycon": "LIGHT_SNOW"
     },
     {
       "datetime": "2026-12-06T20:00+08:00",
       "precipitation": {
+        "value": 1.7249,
+        "probability": 70
+      },
+      "temperature": 1.33,
+      "apparent_temperature": -0.9,
+      "skycon": "MODERATE_SNOW"
+    },
+    {
+      "datetime": "2026-12-06T21:00+08:00",
+      "precipitation": {
+        "value": 2.075,
+        "probability": 70
+      },
+      "temperature": 0.91,
+      "apparent_temperature": -1.4,
+      "skycon": "MODERATE_SNOW"
+    },
+    {
+      "datetime": "2026-12-06T22:00+08:00",
+      "precipitation": {
+        "value": 1.6914,
+        "probability": 70
+      },
+      "temperature": 0.59,
+      "apparent_temperature": -1.7,
+      "skycon": "MODERATE_SNOW"
+    },
+    {
+      "datetime": "2026-12-06T23:00+08:00",
+      "precipitation": {
+        "value": 1.3662,
+        "probability": 70
+      },
+      "temperature": 0.33,
+      "apparent_temperature": -2.0,
+      "skycon": "MODERATE_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T00:00+08:00",
+      "precipitation": {
+        "value": 0.8128,
+        "probability": 60
+      },
+      "temperature": -0.04,
+      "apparent_temperature": -2.8,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T01:00+08:00",
+      "precipitation": {
+        "value": 0.5765,
+        "probability": 60
+      },
+      "temperature": -0.6,
+      "apparent_temperature": -3.4,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T02:00+08:00",
+      "precipitation": {
+        "value": 0.3104,
+        "probability": 60
+      },
+      "temperature": -0.72,
+      "apparent_temperature": -3.5,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T03:00+08:00",
+      "precipitation": {
+        "value": 0.373,
+        "probability": 60
+      },
+      "temperature": -0.93,
+      "apparent_temperature": -3.8,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T04:00+08:00",
+      "precipitation": {
+        "value": 0.2945,
+        "probability": 60
+      },
+      "temperature": -1.25,
+      "apparent_temperature": -4.0,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T05:00+08:00",
+      "precipitation": {
+        "value": 0.267,
+        "probability": 60
+      },
+      "temperature": -1.42,
+      "apparent_temperature": -4.0,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T06:00+08:00",
+      "precipitation": {
+        "value": 0.2333,
+        "probability": 60
+      },
+      "temperature": -1.49,
+      "apparent_temperature": -3.9,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T07:00+08:00",
+      "precipitation": {
+        "value": 0.0753,
+        "probability": 60
+      },
+      "temperature": -1.99,
+      "apparent_temperature": -4.4,
+      "skycon": "LIGHT_SNOW"
+    },
+    {
+      "datetime": "2026-12-07T08:00+08:00",
+      "precipitation": {
         "value": 0.0,
         "probability": 0
       },
-      "temperature": 0.75,
+      "temperature": -1.6,
+      "apparent_temperature": -4.1,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T09:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": -0.52,
+      "apparent_temperature": -3.1,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T10:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 0.44,
+      "apparent_temperature": -2.2,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T11:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.08,
       "apparent_temperature": -1.4,
-      "skycon": "FOG"
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T12:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.8,
+      "apparent_temperature": -0.5,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T13:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 2.65,
+      "apparent_temperature": 0.4,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T14:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 3.16,
+      "apparent_temperature": 1.1,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T15:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 3.45,
+      "apparent_temperature": 1.3,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T16:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 3.14,
+      "apparent_temperature": 1.0,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T17:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 2.28,
+      "apparent_temperature": 0.2,
+      "skycon": "CLOUDY"
+    },
+    {
+      "datetime": "2026-12-07T18:00+08:00",
+      "precipitation": {
+        "value": 0.0,
+        "probability": 0
+      },
+      "temperature": 1.44,
+      "apparent_temperature": -0.8,
+      "skycon": "CLOUDY"
     }
   ]
 }
